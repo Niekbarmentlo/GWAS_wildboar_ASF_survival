@@ -1,0 +1,9 @@
+##intersect the gene list of Sscrofa11.1 with haplotype based regions 
+bedtools intersect -a GWAS_Peaks_0_05_20k.BED -b More_reliable_regions.BED > GWAS_Peaks_0_05_20k_filtered.BED            
+bedtools intersect -a Genes_113.BED -b GWAS_Peaks_0_05_20k_filtered.BED -wa -wb | sort -k 1,1n -k 2,2n > tmp | mv tmp Genes_of_interest_0_05_20k.txt
+#comment: Genes_in_peaks.txt is a subset of Genes_of_interest_0_05_20k.txt, with only genes with gene names.
+
+##windowPI
+bedtools intersect -a GWAS_Peaks_0_05_20k.BED -b PI_values_PCRvsSero.BED -wa -wb #output in .ODS in WindowPI folder
+bedtools intersect -a GWAS_Peaks_0_05_20k.BED -b PI_values_PCRvsSero.BED -wa -wb | sort -k 1,1n -k 2,2n > tmp | mv tmp GWASpeak_genes_PI_differences.BED
+bedtools intersect -a Genes_113.BED -b PI_values_PCRvsSero.BED -wa -wb | sort -k 1,1n -k 2,2n > tmp | mv tmp WholeGenome_PI_differences.BED
