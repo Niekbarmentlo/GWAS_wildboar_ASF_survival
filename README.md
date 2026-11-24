@@ -34,5 +34,6 @@ R_script_FST_pCADD_GWASPEAKs_outliers.R | _Identify SNPs with high differentatio
 R_script_Get_BED_files_genes.R | _This script generates BED files based on the GWAS peaks and an autosomal gene list_
 R_script_GO_TERM.R | _Perform GO term analyses_
 R_script_length_bias.R | _Assess length bias_
+R_script_windowPI.R | _Assess nucleotide diversity GWAS candidate genes_
 R_script_plots_Genes_in_Peaks_Confirmed_impactSnps.R | _Plot Genes in GWAS peaks with SNPs present in the Ensembl reference_
 <br>
