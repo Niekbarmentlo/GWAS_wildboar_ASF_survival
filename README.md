@@ -8,7 +8,7 @@ The entire pipeline uses a VCF to:
 - identify SNPs with higher genetic differentiation and pCADD score
 - identify genes of interest
 
-The bulk of the analyses were performed using BASH scripts including SLURM scripts for High-performance computing. These scripts are identifiable by the '.sh' extension. The output of these main analyses were assessed using R, and bedtools. Sharing all bedtools code would make this repository incomphrensible and overwhelming, so I opted for including a general script showcasing the general logic behind the commands used (i.e. BED_code.txt). In addition, I can highly recommend this sandbox: https://sandbox.bio/tutorials/bedtools-intro/. Similarly, all PLINK code used for filtering is not included. Admittedly, this repository could have been documented more completely; please feel free to reach out to me (niekbarmentlo@gmail.com) when something is unclear.
+The bulk of the analyses were performed using BASH scripts including SLURM scripts for High-performance computing. These scripts are identifiable by the '.sh' extension. The output of these main analyses were assessed using R, and bedtools. Sharing all bedtools code would make this repository incomphrensible and overwhelming, so I opted for including a general script showcasing the general logic behind the commands used (i.e. BED_code.txt). In addition, I can highly recommend this sandbox: https://sandbox.bio/tutorials/bedtools-intro/. Similarly, all PLINK code used for filtering is not included. Please feel free to reach out to me (niekbarmentlo@gmail.com) when something is unclear.
 
 ### Description scripts
 #### sbatch scripts
